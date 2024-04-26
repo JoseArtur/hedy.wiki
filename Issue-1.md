@@ -9,7 +9,9 @@ A user story that clearly identifies the current bug as a problem may be express
 “As a student, I want to see all variables in my code in a concise list in order to find bugs more easily”
 
 The following images show an example of when the current approach satisfies and fails to satisfy the user story respectively
-{s1} {s2}
+
+![satisfies user story](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s1.png)
+![fails to satisfy user story](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s2.png)
 
 ### Source code files
 TODO
