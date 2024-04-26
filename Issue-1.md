@@ -17,14 +17,11 @@ TODO
 ### Design of the fix
 Our solution follows a similar sequence diagram to the original
 
-![](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s3.png)
- original sequence diagram
+![original sequence diagram](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s3.png)
 
 Adding to it some complexity related to showing and hiding the variables 
 
-![](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s4.png)
- sequence diagram of our solution
-
+![sequence diagram of our solution](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s4.png)
 
 The final result transforms the small variables pop up in the upper right corner into a larger tab in the bottom of the code screen
 {s5}
