@@ -32,4 +32,10 @@ TODO - Identify all files relevant to the problem
 TODO - Show how the highlighter flow has been changed by our fix (preferably with a UML diagram)
 
 ### Fix the code
-TODO - Explain our code
+To fix the bug, we have introduced a new SpecialChar token to the grammar file. This token represents the exclamation mark (!), question mark (?), and period (.) characters.
+
+By modifying the highlighter code to support the SpecialChar, the syntax highlighter is now able to correctly recognize and highlight the variable name even when a special character follows it.
+
+### Submit the fix
+
+Our pull request to the Hedy project that addresses issue #5089 may be viewed [here](https://github.com/hedyorg/hedy/pull/5480)
