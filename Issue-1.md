@@ -34,3 +34,6 @@ It can also be hidden completely by clicking the toggle show variables button be
 
 ### Fix source code
 This was achieved by TODO
+
+### Submit the fix
+Our pull request to the Hedy project that addresses issue #5408 may be viewed here
