@@ -25,12 +25,9 @@ Adding to it some complexity related to showing and hiding the variables
 
 ![sequence diagram of our solution](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s4.png)
 
-The final result transforms the small variables pop up in the upper right corner into a larger tab in the bottom of the code screen
-{s5}
-This tab can be expanded by clicking the arrow above the tab
-{s6}
-It can also be hidden completely by clicking the toggle show variables button below the code screen
-{s7}
+The final result transforms the small variables pop up in the upper right corner into a larger tab in the bottom of the code screen. This tab can be expanded by clicking the arrow above the tab. It can also be hidden completely by clicking the toggle show variables button below the code screen, as can be demonstrated by the below video.
+
+https://github.com/JoseArtur/hedy/assets/75997357/d582f964-6757-49e1-b908-b04856a625b6
 
 ### Fix source code
 This was achieved by TODO
