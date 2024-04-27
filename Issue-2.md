@@ -19,22 +19,29 @@ The highlighter, in this case, goes again Hedy logic and is unable to identify t
 
 ### Requirements
 The current bug can be interpreted as going against the following user story, created by us, that illustrates a paradigm of Hedy highlighter logic:
-“As a student, I want to see all variables in my code highlighted in order to trace flows of data back to their origins in the code”
+> “As a student, I want to see all variables in my code highlighted in order to trace flows of data back to their origins in the code”
 
 In the following image we can see how the example given in the previous section of this document would look if it respected the above user story
 
-![satisfies user story](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s9.png)
-
+![image](https://github.com/JoseArtur/hedy/assets/65734671/a6043030-8327-43e6-8357-4c9445b437a8)
 ### Source code files
-TODO - Identify all files relevant to the problem
+The source code file modified on this issue was:
+* **highlighting/lezer-grammars/level2.grammar** - Grammar used by SyntaxTree
 
 ### Design of the fix
-TODO - Show how the highlighter flow has been changed by our fix (preferably with a UML diagram)
+The issue was related to the syntax highlighter not correctly recognizing and highlighting a variable name when it was followed by a special character. This was due to the way the Text token was defined in the grammar file.
+
+Previous Code
+In the previous code, the Text token was defined as any sequence of characters that are not newline (\n), space ( ), or hash (#). This meant that special characters like !, ?, and . were considered part of the Text token, causing the syntax highlighter to not recognize them as separate entities.
+![image](https://github.com/JoseArtur/hedy/assets/65734671/c23d85cb-d80e-4e8e-84b6-e6a87c7f17d9)
+
 
 ### Fix the code
 To fix the bug, we have introduced a new SpecialChar token to the grammar file. This token represents the exclamation mark (!), question mark (?), and period (.) characters.
 
-By modifying the highlighter code to support the SpecialChar, the syntax highlighter is now able to correctly recognize and highlight the variable name even when a special character follows it.
+By modifying the highlighter code to support the SpecialChar, the syntax highlighter can now recognize and highlight the variable name even when a special character follows it.
+
+![image](https://github.com/JoseArtur/hedy/assets/65734671/80d4bfd0-38ed-492a-b461-b9cde78e47b3)
 
 ### Submit the fix
 
