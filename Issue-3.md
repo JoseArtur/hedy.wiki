@@ -32,10 +32,20 @@ To fix this issue we modified the following source code file:
 * **static/js/app.ts** - The main file responsible for front end code
 
 ### Design of the fix
+This issue arose because of the checks made before issuing a missing print statement warning in the function runPythonProgram, that is run after the user clicks the Run code button.
+
+The previous code would check if there was any output from print statements and also if the adventure contained a turtle. It would however neglect to check whether the adventure contained any music.
+
+![Previous code](https://github.com/JoseArtur/hedy/assets/75997357/501486ec-3056-4b1b-acc3-b0d078af0907)
 
 ### Fix source code
+To fix the bug we added a simple check to see if the adventure included any music, in which case no warning would be shown.
+
+![Fixed code](https://github.com/JoseArtur/hedy/assets/75997357/ff618476-742f-4f85-a524-2daac371f3a8)
+
+All tests were successful and missing print statement warnings were no longer shown on music adventures, instead being replaced by the expected success message.
+
+![No more missing print statement warnings shown](https://github.com/JoseArtur/hedy/assets/75997357/63270a0d-b847-4793-82cf-4ac34d847716)
 
 ### Submit the fix
-
-
-
+Our pull request to the Hedy project that addresses issue #5000 may be viewed [here](https://github.com/hedyorg/hedy/pull/5488)
