@@ -28,6 +28,8 @@ With the addition of special output types, the user story stops being universal.
 This new user story is valid not only for music-type but also turtle-type outputs.
 
 ### Source code files
+To fix this issue we modified the following source code file:
+* **static/js/app.ts** - The main file responsible for front end code
 
 ### Design of the fix
 
