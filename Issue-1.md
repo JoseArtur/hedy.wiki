@@ -6,9 +6,9 @@ At present, when a piece of user code is run, a list containing all variables in
 
 ### Requirements
 A user story that clearly identifies the current bug as a problem may be expressed thusly:
-“As a student, I want to see all variables in my code in a concise list in order to find bugs more easily”
+> “As a student, I want to see all variables in my code in a concise list in order to find bugs more easily”
 
-The following images show an example of when the current approach satisfies and fails to satisfy the user story respectively
+The following images show an example of when the current approach satisfies and fails to satisfy the user story respectively.
 
 ![satisfies user story](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s1.png)
 ![fails to satisfy user story](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s2.png)
@@ -17,11 +17,11 @@ The following images show an example of when the current approach satisfies and 
 TODO
 
 ### Design of the fix
-Our solution follows a similar sequence diagram to the original
+Our solution follows a similar sequence diagram to the original.
 
 ![original sequence diagram](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s3.png)
 
-Adding to it some complexity related to showing and hiding the variables 
+Adding to it some complexity related to showing and hiding the variables.
 
 ![sequence diagram of our solution](https://github.com/JoseArtur/hedy/blob/main/wiki_images/s4.png)
 
