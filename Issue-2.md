@@ -9,7 +9,7 @@ name is Hedy
 print name!
 ```
 
-According to Hedy logic, the name in the second statement should be interpreted as the variable name, and the console should therefore read "Hedy" after execution of the code
+According to Hedy logic, the name in the second statement should be interpreted as the variable name, and the console should therefore read "Hedy" after execution of the code.
 
 Indeed, the compiler subscribes to that logic and the result of the print statement is exactly what we would expect. However, upon careful observation, we can identify a bug not in the compiler, but in the highlighter.
 
@@ -21,7 +21,7 @@ The highlighter, in this case, goes again Hedy logic and is unable to identify t
 The current bug can be interpreted as going against the following user story, created by us, that illustrates a paradigm of Hedy highlighter logic:
 > “As a student, I want to see all variables in my code highlighted in order to trace flows of data back to their origins in the code”
 
-In the following image we can see how the example given in the previous section of this document would look if it respected the above user story
+In the following image we can see how the example given in the previous section of this document would look if it respected the above user story.
 
 ![name! highlighted correctly](https://github.com/JoseArtur/hedy/assets/65734671/a6043030-8327-43e6-8357-4c9445b437a8)
 ### Source code files
